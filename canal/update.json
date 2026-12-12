@@ -1,61 +1,77 @@
 {
- "build": "2026-12-11 b2737",
+ "build": "2026-12-11 b2738",
  "clave_ver": 1,
  "deltas": [
   {
-   "archivo": "D_BAS_5304f7de_b30ffa64.txt",
+   "archivo": "D_BAS_5304f7de_f6266ade.txt",
    "base": "5304f7de30fc8d0265dac05cfc517901a4ce64c6b9f14f6a325eff4b9aac3d2a",
-   "bytes": 2891,
-   "bytes_canal": 1416,
-   "destino": "b30ffa64e3ca7e0bad8fa46ae86097436bf646b9514a3d7c21ed3a8533bb8305",
+   "bytes": 3845,
+   "bytes_canal": 1876,
+   "destino": "f6266ade491c93017d0cab7590a13f1845550c24544185ca3c370bf1541a7363",
    "pieza": "BAS"
   },
   {
-   "archivo": "D_BAS_69d161c7_b30ffa64.txt",
+   "archivo": "D_BAS_69d161c7_f6266ade.txt",
    "base": "69d161c79cdbf332b458783a3412fbd560a016264f4c0409184df26f34864761",
-   "bytes": 3024,
-   "bytes_canal": 1512,
-   "destino": "b30ffa64e3ca7e0bad8fa46ae86097436bf646b9514a3d7c21ed3a8533bb8305",
+   "bytes": 3978,
+   "bytes_canal": 1972,
+   "destino": "f6266ade491c93017d0cab7590a13f1845550c24544185ca3c370bf1541a7363",
    "pieza": "BAS"
   },
   {
-   "archivo": "D_BAS_e6d36b3e_b30ffa64.txt",
+   "archivo": "D_BAS_b30ffa64_f6266ade.txt",
+   "base": "b30ffa64e3ca7e0bad8fa46ae86097436bf646b9514a3d7c21ed3a8533bb8305",
+   "bytes": 1095,
+   "bytes_canal": 672,
+   "destino": "f6266ade491c93017d0cab7590a13f1845550c24544185ca3c370bf1541a7363",
+   "pieza": "BAS"
+  },
+  {
+   "archivo": "D_BAS_e6d36b3e_f6266ade.txt",
    "base": "e6d36b3ec945bca78a03881d2e3a91e683f956e94a3c7a5d073139d03a897fab",
-   "bytes": 3574,
-   "bytes_canal": 1848,
-   "destino": "b30ffa64e3ca7e0bad8fa46ae86097436bf646b9514a3d7c21ed3a8533bb8305",
+   "bytes": 4528,
+   "bytes_canal": 2292,
+   "destino": "f6266ade491c93017d0cab7590a13f1845550c24544185ca3c370bf1541a7363",
    "pieza": "BAS"
   },
   {
-   "archivo": "D_CAMBIOS_65dd29ad_afd33e7b.txt",
+   "archivo": "D_CAMBIOS_65dd29ad_ab8fc855.txt",
    "base": "65dd29ad4d4ada80851c22e4ef24b9d574dba8364f32da8bc1e23b625baf0722",
-   "bytes": 1952,
-   "bytes_canal": 1260,
-   "destino": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6",
+   "bytes": 2079,
+   "bytes_canal": 1364,
+   "destino": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf",
    "pieza": "CAMBIOS"
   },
   {
-   "archivo": "D_CAMBIOS_7ceda569_afd33e7b.txt",
+   "archivo": "D_CAMBIOS_7ceda569_ab8fc855.txt",
    "base": "7ceda569208d414e0466c98d23d22d2a1725b82b00188162973d297982c539d8",
-   "bytes": 288,
-   "bytes_canal": 296,
-   "destino": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6",
+   "bytes": 415,
+   "bytes_canal": 420,
+   "destino": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf",
    "pieza": "CAMBIOS"
   },
   {
-   "archivo": "D_CAMBIOS_9c809f6a_afd33e7b.txt",
+   "archivo": "D_CAMBIOS_9c809f6a_ab8fc855.txt",
    "base": "9c809f6ae3e3d88cd3691d7e06f1a0e79a48e717310b34c456cb432766312129",
-   "bytes": 1684,
-   "bytes_canal": 1088,
-   "destino": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6",
+   "bytes": 1811,
+   "bytes_canal": 1200,
+   "destino": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf",
    "pieza": "CAMBIOS"
   },
   {
-   "archivo": "D_CAMBIOS_b590d5f6_afd33e7b.txt",
+   "archivo": "D_CAMBIOS_afd33e7b_ab8fc855.txt",
+   "base": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6",
+   "bytes": 146,
+   "bytes_canal": 200,
+   "destino": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf",
+   "pieza": "CAMBIOS"
+  },
+  {
+   "archivo": "D_CAMBIOS_b590d5f6_ab8fc855.txt",
    "base": "b590d5f6728b18099093d6a6f7dd1133bc161ab1fbc2f4564170f8713fb9e9ba",
-   "bytes": 1537,
-   "bytes_canal": 984,
-   "destino": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6",
+   "bytes": 1664,
+   "bytes_canal": 1096,
+   "destino": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf",
    "pieza": "CAMBIOS"
   },
   {
@@ -83,41 +99,49 @@
    "pieza": "X_MODFH_ACTOS"
   },
   {
-   "archivo": "D_X_MODFH_SANCIONES_adc9aea3_6f98a3e2.txt",
-   "base": "adc9aea3c004e3274ebbae88360f5101ac3515f8181e5db1a56e0e1c94fd1412",
-   "bytes": 4134,
-   "bytes_canal": 1992,
-   "destino": "6f98a3e254d4147a3991a40c8a3a69d77fee5bf8001da0825d96f34b5f208757",
+   "archivo": "D_X_MODFH_SANCIONES_6f98a3e2_2b6a5550.txt",
+   "base": "6f98a3e254d4147a3991a40c8a3a69d77fee5bf8001da0825d96f34b5f208757",
+   "bytes": 23505,
+   "bytes_canal": 9888,
+   "destino": "2b6a55504ae0fe58ca22d4172a05a6d288e611c6921258fc14a902e568e9287b",
    "pieza": "X_MODFH_SANCIONES"
   },
   {
-   "archivo": "D_X_MODFH_SANCIONES_ee56e5ca_6f98a3e2.txt",
+   "archivo": "D_X_MODFH_SANCIONES_adc9aea3_2b6a5550.txt",
+   "base": "adc9aea3c004e3274ebbae88360f5101ac3515f8181e5db1a56e0e1c94fd1412",
+   "bytes": 27624,
+   "bytes_canal": 11564,
+   "destino": "2b6a55504ae0fe58ca22d4172a05a6d288e611c6921258fc14a902e568e9287b",
+   "pieza": "X_MODFH_SANCIONES"
+  },
+  {
+   "archivo": "D_X_MODFH_SANCIONES_ee56e5ca_2b6a5550.txt",
    "base": "ee56e5ca6b4c8273a6ffe7425f8aa64729049e83704716db143f446e3870c92c",
-   "bytes": 531,
-   "bytes_canal": 388,
-   "destino": "6f98a3e254d4147a3991a40c8a3a69d77fee5bf8001da0825d96f34b5f208757",
+   "bytes": 24021,
+   "bytes_canal": 10132,
+   "destino": "2b6a55504ae0fe58ca22d4172a05a6d288e611c6921258fc14a902e568e9287b",
    "pieza": "X_MODFH_SANCIONES"
   }
  ],
- "generado": "2026-12-11 11:14",
+ "generado": "2026-12-12 18:04",
  "piezas": {
   "BAS": {
    "archivo": "BAS.txt",
-   "bytes": 763822,
-   "bytes_canal": 238984,
+   "bytes": 764279,
+   "bytes_canal": 239172,
    "ext": "",
    "extra": "",
-   "lineas": 18036,
-   "sha256": "b30ffa64e3ca7e0bad8fa46ae86097436bf646b9514a3d7c21ed3a8533bb8305"
+   "lineas": 18039,
+   "sha256": "f6266ade491c93017d0cab7590a13f1845550c24544185ca3c370bf1541a7363"
   },
   "CAMBIOS": {
    "archivo": "CAMBIOS.txt",
-   "bytes": 264615,
-   "bytes_canal": 114992,
+   "bytes": 264742,
+   "bytes_canal": 115084,
    "ext": "",
    "extra": "",
-   "lineas": 1307,
-   "sha256": "afd33e7b26874378b7261582c8ba201e58f36cedd304948d5e5e55bd34d6ecb6"
+   "lineas": 1308,
+   "sha256": "ab8fc855b0688342b145d40976d1cb777f370d6e9d4a67ee1e8a3367354d7daf"
   },
   "P_1811": {
    "archivo": "P_1811.txt",
@@ -418,12 +442,12 @@
   },
   "X_MODFH_SANCIONES": {
    "archivo": "X_MODFH_SANCIONES.txt",
-   "bytes": 1440323,
-   "bytes_canal": 460000,
+   "bytes": 1461639,
+   "bytes_canal": 467760,
    "ext": "",
    "extra": "",
-   "lineas": 33194,
-   "sha256": "6f98a3e254d4147a3991a40c8a3a69d77fee5bf8001da0825d96f34b5f208757"
+   "lineas": 33660,
+   "sha256": "2b6a55504ae0fe58ca22d4172a05a6d288e611c6921258fc14a902e568e9287b"
   },
   "X_MPDFTEXT": {
    "archivo": "X_MPDFTEXT.txt",
